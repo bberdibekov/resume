@@ -1,0 +1,11 @@
+[project]
+name = "resume"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.72.0",
+    "ollama>=0.6.0",
+    "requests>=2.32.5",
+]
